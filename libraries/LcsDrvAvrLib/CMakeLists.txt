@@ -6,7 +6,9 @@ project( LcsDrvAvrLib C CXX ASM )
 
 add_library( LcsDrvAvrLib STATIC
 
+    LcsDrvAvrLib.h
     LcsDrvAvrLib.cpp
+    # LcsDrvAvrServoLib.cpp
 )
 
 target_include_directories(LcsDrvAvrLib

@@ -44,10 +44,6 @@
 //  GNU General Public License:  http://opensource.org/licenses/GPL-3.0
 //
 //========================================================================================
-#include "arduino.h"
-#include <stdint.h>
-#include <avr/io.h>
-#include <avr/interrupt.h>
 #include "LcsDrvAvrLib.h"
 
 using namespace LCSDRV;
